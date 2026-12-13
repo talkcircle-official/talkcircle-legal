@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Talk Circle — Legal, Privacy &amp; Compliance Center</title>
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --dark: #0f172a;
+      --text: #334155;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--dark);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      letter-spacing: -0.02em;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--primary);
+      display: inline-block;
+    }
+    .badge {
+      font-size: 11px;
+      background: #eef2ff;
+      color: var(--primary);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 14px;
+    }
+    .links a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .links a:hover, .links a.active {
+      color: var(--primary);
+      font-weight: 600;
+    }
+    main {
+      max-width: 1040px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #ffffff 0%, #f5f3ff 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 44px 40px;
+      margin-bottom: 32px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .hero-eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      font-size: 32px;
+      color: var(--dark);
+      line-height: 1.25;
+      margin-bottom: 14px;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 760px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card:hover {
+      border-color: var(--primary);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(79, 70, 229, 0.08);
+    }
+    .card h2 {
+      font-size: 18px;
+      color: var(--dark);
+      margin-bottom: 10px;
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .card-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary);
+    }
+    .compliance-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 32px;
+    }
+    .compliance-card h3 {
+      font-size: 17px;
+      color: var(--dark);
+      margin-bottom: 14px;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      font-size: 14px;
+    }
+    .meta-item strong {
+      display: block;
+      color: var(--dark);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+    footer {
+      max-width: 1040px;
+      margin: 48px auto 36px;
+      padding: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    @media (max-width: 640px) {
+      .hero { padding: 28px 22px; }
+      .hero h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html"><span class="brand-dot"></span> Talk Circle <span class="badge">Legal &amp; Trust Center</span></a>
+      <nav class="links">
+        <a class="active" href="index.html">Overview</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="contact.html">Contact &amp; Grievance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-eyebrow">Official Corporate Governance &amp; Compliance</div>
+      <h1>Legal, Privacy &amp; Trust Center</h1>
+      <p>Talk Circle is committed to user privacy, 18+ community safety, transparent wallet billing, and full compliance with India&rsquo;s Digital Personal Data Protection Act, 2023 (DPDP Act) and Information Technology Rules, 2021.</p>
+    </section>
+
+    <section class="grid">
+      <a class="card" href="privacy-policy.html">
+        <div>
+          <h2>Privacy Policy</h2>
+          <p>Detailed disclosure of how we collect, process, safeguard, retain, and permanently delete personal data across Android, iOS, and Web.</p>
+        </div>
+        <span class="card-link">Read Privacy Policy &rarr;</span>
+      </a>
+
+      <a class="card" href="terms.html">
+        <div>
+          <h2>Terms &amp; Conditions</h2>
+          <p>Governing user agreement covering 18+ eligibility, prepaid Talk Minutes, zero-tolerance safety rules, virtual gifts, and host payout terms.</p>
+        </div>
+        <span class="card-link">Read Terms of Service &rarr;</span>
+      </a>
+
+      <a class="card" href="refund-policy.html">
+        <div>
+          <h2>Refund &amp; Cancellation Policy</h2>
+          <p>Clear rules for prepaid wallet recharges, zero-deduction short/unanswered calls, and failed or duplicate Razorpay transaction resolution.</p>
+        </div>
+        <span class="card-link">Read Refund Policy &rarr;</span>
+      </a>
+
+      <a class="card" href="contact.html">
+        <div>
+          <h2>Contact &amp; Grievance Officer</h2>
+          <p>Statutory Grievance Officer contact details, Ahmedabad principal office address, support hours, and account deletion procedure.</p>
+        </div>
+        <span class="card-link">View Contact Details &rarr;</span>
+      </a>
+    </section>
+
+    <section class="compliance-card">
+      <h3>Registered Business &amp; Statutory Entity Details</h3>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <strong>Legal Entity Name</strong>
+          TALK CIRCLE (Sole Proprietorship)
+        </div>
+        <div class="meta-item">
+          <strong>MSME Udyam Registration</strong>
+          UDYAM-GJ-01-0716280
+        </div>
+        <div class="meta-item">
+          <strong>Proprietor &amp; Grievance Officer</strong>
+          Om Verma
+        </div>
+        <div class="meta-item">
+          <strong>Support &amp; Compliance Email</strong>
+          support.talkcircle@gmail.com
+        </div>
+        <div class="meta-item" style="grid-column: 1 / -1;">
+          <strong>Principal Place of Business</strong>
+          54, 2nd Floor, Khodiyar Nagar, D-Cabin, Yogi Nagar Road, Sabarmati, Ahmedabad, Gujarat &ndash; 380019, India
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>&copy; 2026 <strong>TALK CIRCLE</strong> (UDYAM-GJ-01-0716280). All rights reserved.</div>
+    <div>Ahmedabad, Gujarat, India &middot; support.talkcircle@gmail.com</div>
+  </footer>
+</body>
+</html>
